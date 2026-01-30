@@ -1,0 +1,15 @@
+node_modules
+npm-debug.log
+coverage
+.git
+.gitignore
+.env
+.env.*
+*.md
+tests
+.eslintrc.js
+jest.config.js
+docker-compose.yml
+kubernetes
+terraform
+.github
